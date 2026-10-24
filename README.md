@@ -238,3 +238,44 @@ Check filters, mobile layout, project ordering, and editor contribution export:
 ```sh
 node scripts/check-project-filters.mjs /path/to/jekyll-build
 ```
+
+## Portfolio analytics (Umami)
+
+Create a website for `bradylin.com` in your Umami account. Copy its public website
+ID and script URL into `analytics.umami_data_website_id` and `analytics.umami_src`
+in `_config.yml`, then deploy. Do not put account passwords or API keys in the
+repository. Both settings must be filled before any tracking scripts are emitted;
+tracking runs only in production builds on the configured domains. Leave the
+other analytics providers empty to avoid duplicate tracking.
+
+In the Umami dashboard, select this website and a date range:
+
+- Overview: visits, pages, referrers, approximate locations, and devices.
+- UTM insight: LinkedIn versus application visits, broken down by source,
+  medium, and campaign.
+- Events: `resume_click` (résumé page link), `resume_download` (explicit PDF
+  download link), `resume_open` (PDF fallback), and `contact_click` (email,
+  LinkedIn, or contact page). Event properties include the channel and campaign
+  labels when available. Clicks indicate intent, not a completed download or
+  sent message. The embedded PDF viewer's own buttons are not tracked.
+
+Generate links locally:
+
+```sh
+npm run tracking-link -- linkedin profile
+npm run tracking-link -- acme application mechanical-engineer
+```
+
+Use company/role labels rather than recruiter names or emails. Campaign labels
+are visible in URLs and retained in sessionStorage in the same tab for 30 minutes
+so later click events retain their source. New tagged arrivals replace prior
+labels. Storage being blocked does not break navigation or current-page tracking.
+No visitor notifications or popups are added. Scripts and URL tags remain
+inspectable; this does not identify recruiters or prove a person visited.
+Blockers, forwarded links, and automated scanners can affect results. Direct PDF
+visits cannot execute analytics; share the homepage or résumé page instead.
+
+Verification: `npm test`, then `JEKYLL_ENV=production bundle exec jekyll build`.
+After configuring and deploying, open a tagged link and click the explicit PDF
+link; confirm a visit in the dashboard and `resume_download` in Events. A real
+end-to-end dashboard check requires the account's tracking configuration.

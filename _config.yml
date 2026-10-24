@@ -109,8 +109,9 @@ analytics:
   google_analytics_id: "" # G-XXXXXXXXXX
   gtm_id: "" # GTM-XXXXXXXX
   plausible_data_domain: "" # example: mywebsite.com
-  umami_data_website_id: "" # example: "ddd14336-5fb0-4cdd-8f32-e1bfa906cc2b"
-  umami_src: "" # "https://analytics.eu.umami.is/script.js"
+  umami_data_website_id: "38ec7ba4-6af7-40ad-bbf7-83fa43020341"
+  umami_src: "https://cloud.umami.is/script.js"
+  umami_domains: "bradylin.com,www.bradylin.com,bylin-code.github.io"
 
 contact_form: 
   use_netlify_form: false

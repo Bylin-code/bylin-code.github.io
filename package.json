@@ -2,6 +2,7 @@
   "name": "brady-portfolio-maintenance",
   "private": true,
   "scripts": {
+    "tracking-link": "node scripts/tracking-link.mjs",
     "build:admin": "node scripts/build-admin.mjs",
     "test": "node --test tests/*.test.cjs",
     "test:visual": "node scripts/compare-site.mjs",

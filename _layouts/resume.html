@@ -7,9 +7,10 @@ body_classes: page-resume
   <div class="container">
     <div class="row">
       <div class="col-12 col-lg-8">
+        <p><a href="{{ page.resume_file | relative_url }}" download data-portfolio-event="resume_download">Download résumé (PDF)</a></p>
         <div class="resume-document">
           <object class="resume-pdf" data="{{ page.resume_file | relative_url }}#view=FitH" type="application/pdf">
-            <p>Your browser cannot display the PDF here. <a href="{{ page.resume_file | relative_url }}">Open or download the resume.</a></p>
+            <p>Your browser cannot display the PDF here. <a href="{{ page.resume_file | relative_url }}" data-portfolio-event="resume_open">Open or download the resume.</a></p>
           </object>
         </div>
       </div>
