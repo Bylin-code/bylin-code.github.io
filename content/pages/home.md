@@ -23,8 +23,8 @@ projects:
   columns: 3 # 1 | 2 | 3 | 4
 
 actions:
-  heading: "Looking for your next robotics intern?"
-  sub_heading: "I’m seeking academic quarter or summer internships in robotics and mechatronics. I’d love to learn about your team."
+  heading: "Building something cool?"
+  sub_heading: "I’m always looking for new opportunities and ambitious robotics projects to be part of. I’d love to hear what you’re working on."
   resume_text: "View resume"
   resume_link: "/resume/"
   contact_text: "Get in touch"

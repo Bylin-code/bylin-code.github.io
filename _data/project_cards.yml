@@ -1,4 +1,6 @@
 # Short card copy. Full project details stay in content/_projects.
+ceras-humanoid-arms:
+  summary: "Founded a 70-member club building a drumming humanoid, starting with its two arms."
 dreaming-objects:
   summary: "Four interactive objects. Won the $50K grand prize at MIT Media Lab’s HARD MODE hackathon."
 stradex:
