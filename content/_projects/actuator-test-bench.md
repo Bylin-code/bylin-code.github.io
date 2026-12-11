@@ -23,7 +23,7 @@ gallery:
     caption: "The results browser, showing torque variation across repeated revolutions and comparisons between test runs"
     fit: contain
 ---
-Hardware team at Mundane Systems wanted new actuators for the next-gen humanoid robot arms, so I built an automated test bench to compare 50+ actuator models from more than 10 suppliers. I owned the mechanical design, assembly, driver integration, test automation, and analysis. 
+Hardware team at Mundane Systems wanted new actuators for the next-gen humanoid robot arms. To find the absolute best fit, I built an automated test bench comparing 50+ actuator models from more than 10 suppliers. I owned the mechanical design, assembly, driver integration, test automation, and analysis. 
 
 ### Engineering challenges and my solutions
 
@@ -37,4 +37,4 @@ Hardware team at Mundane Systems wanted new actuators for the next-gen humanoid 
 
 The evaluation helped the team select HighTorque actuators for the new arms. Estimated hardware costs were $4,000–$5,000, compared with roughly $35,000 for a commercial rig; this is a hardware-cost comparison, not a claim of equivalent specifications or certification.
 
-I learn a ton doing this project, having to really appreciate all the headache that goes into integrating the mechancial, electrical, and software components of a complex testing device. 
+I learn a ton doing this project, having to really appreciate the headache and late nights that go into integrating the mechancial, electrical, and software components of a complex testing device. What doesn't kill you makes you stronger I guess. 

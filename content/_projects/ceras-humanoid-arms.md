@@ -3,7 +3,7 @@ layout: project
 collaboration: "Team"
 project_type: "Personal Project"
 gallery_style: split
-gallery_count: 6
+gallery_count: 7
 gallery_flip: false
 title: "CERAS HUMANOID ARMS"
 description: "Two custom seven-joint arms, the first step toward a music-playing humanoid, with every link sized from loads in a dynamics simulator I built."
@@ -21,6 +21,9 @@ gallery:
     caption: "FEA on a link between two actuators, using load cases from Load Lab"
   - image: "/assets/images/my-projects/ceras-humanoid-arms/load-lab-runner.jpg"
     caption: "Load Lab's Runner tab during a free-motion test with a 5 kg payload"
+  - image: "/assets/images/my-projects/ceras-humanoid-arms/load-lab-histogram.png"
+    caption: "Load Lab's Viewer tab, showing a link's load limits and force histogram to guide FEA load selection"
+    fit: contain
   - image: "/assets/images/my-projects/ceras-humanoid-arms/sim-to-real-openarm.jpg"
     caption: "Running our MuJoCo control code on physical OpenArm arms"
   - image: "/assets/images/my-projects/ceras-humanoid-arms/midi-drummer-sim.jpg"
@@ -34,13 +37,11 @@ We started with the arms. They're two seven-joint arms driven by RobStride actua
 
 ### Load Lab: where the FEA numbers come from
 
-I started Load Lab and wrote most of it. It simulates the arm in MuJoCo and records the force and moment at every joint interface, on every physics step, in each link's own frame. It searches for worst-case loads in three ways:
+I started Load Lab and wrote most of it. It records joint-interface forces and moments in MuJoCo and exports FEA setups for each link. My teammate Jake built the campaign search.
 
-- **Free motion:** random pose-to-pose moves, pushed to the fastest speed that still tracks within 5°. Moves that self-collide or lose tracking are rejected, so impossible motions don't inflate the loads.
-- **Restrained:** the tool tip is welded in place while every motor runs at full positive, zero, or full negative torque, in every combination.
-- **Static bounds:** the worst gravity pose, and a blocked tip with the motors at peak torque.
+A 50-hour remote run covered repeated motion sweeps with 0, 2, and 5 kg payloads and collision tests at different motor speeds. Aggressive swings with 5 kg generally exceeded simulated drum-strike loads, helping us size the linkages for tasks beyond drumming.
 
-For any link, it exports a ready-to-run FEA setup and checks that the forces and moments balance. A web dashboard runs the tests and lets you click any peak load to replay the motion that caused it. One run with a 5 kg payload kept 314 of 1,000 trials and recorded 643,860 physics samples at the first link. My teammate Jake built the campaign search and the static load cases.
+The dashboard's load histograms show means, outliers, and distribution shapes. Users can replay outlier and near-median sweeps in MuJoCo to understand the motions behind the loads and choose FEA load cases and limits.
 
 ### Mechanical
 
