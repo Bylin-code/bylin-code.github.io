@@ -38,7 +38,8 @@ At Mundane Systems, I helped bring new robot arms into the existing leader–fol
 
 - Integrated URDFs and calibrated joint mappings, encoder directions, offsets, and torque limits for the new seven-DOF HighTorque arms.
 - Tuned Pinocchio gravity compensation through single-joint and full-arm float tests, supporting 1 kHz local control over CAN FD.
-- Characterized Coulomb friction and developed compensation profiles; some joints still needed validation.
+- Characterized Coulomb friction and developed compensation profiles.
+- Implemented high-frequency joint dithering to largely eliminate static friction effects for better haptics. 
 
 ### Ethernet teleoperation
 

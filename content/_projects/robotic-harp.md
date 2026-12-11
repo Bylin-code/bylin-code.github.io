@@ -22,7 +22,7 @@ gallery:
   - image: "/assets/images/my-projects/robotic-harp/robotic-harp1.jpg"
     caption: "ROBOTIC HARP under the blue sky"
 ---
-**ROBOTIC HARP** is a self-playing harp I built over two weekends in the start of my junior year of highschool. My school commisioned me to build an acoustic structure that would be displayed by the makerspace and should “capture some eyeballs,” thus, ROBOTIC HARP was born.
+**ROBOTIC HARP** is a self-playing harp I built over two weekends in the start of my junior year of highschool. My school commisioned me to build an acoustic structure that would be displayed by the makerspace and should “capture some eyeballs,” thus, the robot harop was born.
 
 21 servos are attached to an adjustable 2020 aluminum extrusion rail mounted on a 3D printed frame. Each servo has a hand-carved silicone plug designed to produce a pluck that sounds like that of a human finger. An Arduino Leonardo handles the MIDI signal processing while an Arduino Mega controls the servos with it’s many PWM-enabled pins. The two MCUs communicate with each other over I2C.
 

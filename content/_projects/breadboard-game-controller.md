@@ -6,7 +6,7 @@ gallery_style: split
 gallery_count: 2
 gallery_flip: false
 title: "BREADBOARD GAME CONTROLLER"
-description: "A homemade USB controller with custom Minecraft hotkeys."
+description: "Breadboard game controller with custom hotkeys to efficiently play Minecraft."
 date: 2021-02-01
 featured: false
 display: true
@@ -24,6 +24,8 @@ gallery:
     aspect_ratio: "4 / 3"
     fit: contain
 ---
-I built a video game controller on breadboards using an Arduino Pro Micro, chosen for its native USB support. I wired up buttons and joysticks, programmed their inputs, and used it to play Minecraft on my computer.
+A goofy project I did in highschool to more efficiently play Minecraft during brutal COVID lockdowns in China. 
 
-Writing the controls myself let me add custom hotkeys for actions beyond a standard controller’s bindings. It was a hands-on introduction to turning physical inputs into something I could use in a game.
+It's a video game controller on breadboards using an Arduino Pro Micro, chosen for its native USB support. I wired up buttons and joysticks, then programmed their inputs.
+
+I even added custom mult-step hotkeys to obliterate SkyBlocks Bedwars, like a key to specifically perform god-bridging at inhumane speeds.

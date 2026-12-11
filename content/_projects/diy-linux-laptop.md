@@ -6,7 +6,7 @@ gallery_style: rows
 gallery_count: 4
 gallery_flip: false
 title: "DIY LINUX LAPTOP"
-description: "A Raspberry Pi, a styrofoam box, and my first experiments with Linux."
+description: "A Raspberry pi, an SSD, a keyboard, and a power bank neatly packaged in a foam box"
 date: 2019-12-01
 featured: false
 display: true
@@ -34,4 +34,4 @@ gallery:
 ---
 I put a Raspberry Pi, monitor, and keyboard into a styrofoam box to make my own Linux laptop. For storage, I salvaged an SSD from a broken ThinkPad my dad had and configured the Pi to boot from it.
 
-It was a fun assembly project and my introduction to experimenting with Linux: fitting the parts together, figuring out the boot setup, and exploring an operating system I could tinker with.
+It was a fun assembly project and my introduction to experimenting with Linux, Kali Linux specifically. I felt like a hacker. Which I think was pretty cool thing to feel back then. 

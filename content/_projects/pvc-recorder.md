@@ -28,8 +28,12 @@ gallery:
     aspect_ratio: "16 / 9"
     fit: contain
 ---
-I had just finished sixth grade and had no access to power tools, so I made a recorder from PVC pipe by hand. I measured out the finger holes and manually twisted a drill bit to make each one, then used a bread knife to cut out the sound hole. The total cost was about three Canadian dollars.
+I had just finished sixth grade and had no access to power tools, so I made this recorder from PVC pipe by hand. 
+
+I measured out the finger holes and manually twisted a drill bit to make each one, then used a bread knife to cut out the sound hole. The total cost was about three Canadian dollars.
 
 Here’s sixth-grade me showing it off:
 
 {% include youtube.html id="mI0goFFEQzk" %}
+
+My manual drill-bit-twisting skills definitely improved by doing this project, absolutely life-changing experience!!

@@ -22,8 +22,10 @@ gallery:
   - image: "/assets/images/my-projects/haptics-test-rig/machined-parts.jpg"
     caption: "Custom CNC-machined aluminum parts, ready for assembly"
 ---
-At Mundane Systems, I designed and built a rig to measure how accurately a teleoperation system reproduces force feedback, independently of its motor signals.
+Haptics team needed to quantify the quality of novel haptics algorithms, so I designed and built a rig to measure how accurately a teleoperation system reproduces force feedback, independently of its motor signals.
 
 Paired motors connect through carbon-fibre arms to load cells on linear stages. A motor-driven lead screw moves the follower while the leader stays fixed, letting the team compare both sides’ responses across different test motions.
 
-I owned the Fusion 360 design, custom CNC-machined parts, DFM/DFA, and GD&T drawings, then helped integrate the hardware with the team’s software. Completed in June 2026, the rig was handed over for haptics testing; the team owned the algorithms and subsequent experiments.
+I owned the CAD design, custom CNC-machined parts, DFM/DFA, and GD&T drawings, then helped integrate the hardware with the team’s software. Completed in June 2026, the rig was handed over for haptics testing; the team owned the algorithms and subsequent experiments.
+
+Great little refresher for my Fusion360 skills as a mainly Solidworks / Onshape guy!
