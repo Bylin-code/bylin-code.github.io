@@ -7,9 +7,9 @@ gallery_count: 4
 gallery_flip: false
 title: "HUMANOID CONTROLS"
 description: "Arm integration, Ethernet teleoperation, and headset-driven neck controls."
+date: 2026-09-08
 featured: true
 display: true
-date: 2026-09-08
 role: "Controls Engineer — Mundane Systems Inc."
 contributions: ["Software development"]
 skills: "C++, Python, ROS 2, Pinocchio, URDF, CAN, Gravity compensation, PD control, Hardware integration"

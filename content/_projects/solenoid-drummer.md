@@ -16,15 +16,15 @@ skills: "Arduino, C++, MIDI signal processing, I2C, CAD, 3D Printing"
 thumbnail: "/assets/images/my-projects/solenoid-drummer/thumbnail.jpeg"
 gallery:
   - image: "/assets/images/my-projects/solenoid-drummer/solenoid-drummer4.jpg"
-    caption: "SOLENOID DRUMMER bucket solenoid robot drummer in full performance setup"
+    caption: "SOLENOID DRUMMER lit up in full performance setup"
   - image: "/assets/images/my-projects/solenoid-drummer/solenoid-drummer1.jpg"
-    caption: "Solenoid actuation system and timing control circuitry"
+    caption: "Walking visitors through how the drummer works"
   - image: "/assets/images/my-projects/solenoid-drummer/solenoid-drummer2.jpg"
-    caption: "Precision bucket positioning and mounting hardware"
+    caption: "Wiring up the solenoids and LED strips with my team"
   - image: "/assets/images/my-projects/solenoid-drummer/solenoid-drummer6.jpg"
-    caption: "Precision bucket positioning and mounting hardware"
+    caption: "The control board: power supply, relay modules, and Arduino"
   - image: "/assets/images/my-projects/solenoid-drummer/solenoid-drummer5.jpg"
-    caption: "Precision bucket positioning and mounting hardware"
+    caption: "Side view of the buckets, cymbal arms, and solenoid mounts"
 ---
 SOLENOID DRUMMER is a cement bucket drummer robot that my team (a team which precurses CERAS) and I built over my sophomore year of highschool. The lack of good funding meant we had to be extremely efficient with parts sourcing, and we ended up spending under 150 USD for the entire project.
 

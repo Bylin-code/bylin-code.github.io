@@ -6,7 +6,7 @@ gallery_style: hero
 gallery_count: 1
 gallery_flip: false
 title: "SWAPXY (in progress)"
-description: "a 1.5m x 1.5m CoreCY gantry robot designed to autonomously manage the battery swapping process for a 150+ drone fleet"
+description: "a 1.5m x 1.5m CoreXY gantry robot designed to autonomously manage the battery swapping process for a 150+ drone fleet"
 date: 2025-09-05
 featured: false
 display: false

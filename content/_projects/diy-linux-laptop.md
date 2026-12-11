@@ -1,7 +1,7 @@
 ---
 layout: project
-project_type: "Personal Project"
 collaboration: "Solo"
+project_type: "Personal Project"
 gallery_style: rows
 gallery_count: 4
 gallery_flip: false
